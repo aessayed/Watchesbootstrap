@@ -1,0 +1,16 @@
+.fontsiz{
+font-size: 30px;
+}
+.star-icon input{
+     display: none;
+     
+}
+.star-icon label{
+    cursor: pointer;
+}
+.star-icon input:checked + label~label {
+    color: rgb(214, 146, 0);
+}
+.categories{
+    margin: 40px 0;
+}
